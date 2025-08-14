@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+venv/
+# Ignore DB and TXT files if not used
+*.db
+*.txt
